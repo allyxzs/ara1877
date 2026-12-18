@@ -1,0 +1,17 @@
+{
+  "name": "ara1877-traffic-flow",
+  "version": "1.0.0",
+  "description": "Traffic Flow Simulator: ARA 1877 simulates signalised approaches: from lanes, green time, cycle and demand it computes capacity, volume/capacity ratio, a Webster-style delay estimate, level of service A\u2013F and the queue left after ten cycles, and flags oversaturated approaches. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
