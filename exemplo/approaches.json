@@ -1,0 +1,45 @@
+{
+  "demand_pct": 100,
+  "approaches": [
+    {
+      "name": "North Ave",
+      "lanes": 3,
+      "green_s": 38,
+      "cycle_s": 90,
+      "demand_vph": 2100,
+      "sat_per_lane": 1800
+    },
+    {
+      "name": "East St",
+      "lanes": 2,
+      "green_s": 30,
+      "cycle_s": 90,
+      "demand_vph": 1150,
+      "sat_per_lane": 1800
+    },
+    {
+      "name": "South Ave",
+      "lanes": 3,
+      "green_s": 34,
+      "cycle_s": 90,
+      "demand_vph": 1980,
+      "sat_per_lane": 1800
+    },
+    {
+      "name": "West St",
+      "lanes": 2,
+      "green_s": 26,
+      "cycle_s": 90,
+      "demand_vph": 1420,
+      "sat_per_lane": 1800
+    },
+    {
+      "name": "Market Sq",
+      "lanes": 1,
+      "green_s": 22,
+      "cycle_s": 90,
+      "demand_vph": 520,
+      "sat_per_lane": 1700
+    }
+  ]
+}
